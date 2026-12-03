@@ -11,8 +11,8 @@ Havainnot on kirjattu myös `main.cpp`:n kommentteihin.
 
 ## Lähteet
 
-- Opettajan kurssimateriaali: Muistiosoite, osoitin ja referenssi; Olio argumenttina; Referenssi argumenttina. Olio-ohjelmointi, Oulun ammattikorkeakoulu. (luettu 2.12.2026)
+- Opettajan kurssimateriaali: Muistiosoite, osoitin ja referenssi; Olio argumenttina; Referenssi argumenttina. Olio-ohjelmointi, Oulun ammattikorkeakoulu.
 - Learn C++. Chapter 12: Compound Types: References and Pointers (12.3 Lvalue references,
-  12.5 Pass by lvalue reference, 12.7 Introduction to pointers). https://www.learncpp.com/ (luettu 2.12.2026)
+  12.5 Pass by lvalue reference, 12.7 Introduction to pointers). https://www.learncpp.com/
 - The Cherno: C++-videosarja. YouTube. https://www.youtube.com/playlist?list=PLlrATfBNZ98dudnM48yfGUldqGD0S4FFb
-- Claude (Anthropic), tekoälyavustaja: apuna vaiheittaisessa ohjeistuksessa ja virheiden selvittämisessä. (käytetty 2.–3.12.2026)
+- Claude (Anthropic), tekoälyavustaja: apuna vaiheittaisessa ohjeistuksessa ja virheiden selvittämisessä.
